@@ -1,16 +1,91 @@
-# React + Vite
+# MUKESH Digital Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern personal portfolio website showcasing engineering education, technical skills, software projects, electronics, artificial intelligence, and professional achievements.
 
-Currently, two official plugins are available:
+## About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This portfolio represents my journey as an Electronics and Communication Engineering student and aspiring technology developer.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive modern user interface
+- Dark glass-inspired design
+- Interactive project showcase
+- Technical skills section
+- Education and experience timeline
+- Certifications and achievements
+- Resume page
+- Contact page
+- Search engine optimization
+- Accessibility support
+- Smooth animations
 
-## Expanding the Oxlint configuration
+## Technology Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React
+- Vite
+- Tailwind CSS
+- React Router
+- Framer Motion
+- Lucide React
+- GitHub
+- Vercel
+
+## Local Development
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start development server:
+
+```bash
+npm run dev
+```
+
+Create production build:
+
+```bash
+npm run build
+```
+
+Preview production build:
+
+```bash
+npm run preview
+```
+
+Run automated tests:
+
+```bash
+npm run test
+```
+
+## Project Structure
+
+```text
+src/
+├── components/
+├── config/
+├── data/
+├── pages/
+├── routes/
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## Deployment
+
+This website is designed to be deployed using Vercel with automatic deployments from the `main` GitHub branch.
+
+## Author
+
+**Mukesh**
+Electronics and Communication Engineering student interested in AI, machine learning, electronics, computer vision, and software development.
+
+## License
+
+All rights reserved.

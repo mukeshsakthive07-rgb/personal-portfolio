@@ -8,7 +8,7 @@ export default function Button({
   ...props
 }) {
   const variants = {
-    primary: 'bg-primary text-white hover:bg-secondary hover:text-background',
+    primary: 'bg-purple-600 text-white hover:bg-secondary hover:text-background',
     secondary: 'border border-border bg-card text-white hover:border-primary',
     outline: 'border border-primary text-secondary hover:bg-primary hover:text-white',
   };

@@ -17,8 +17,9 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-xl">
       <nav aria-label="Main navigation" className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
 
-        <Link to="/" aria-label="MUKESH Digital Portfolio home" className="font-heading text-2xl font-bold">
-          M<span className="text-primary">.</span>
+        <Link to="/" className="font-heading text-2xl font-bold">
+          <span aria-hidden="true">M<span className="text-primary">.</span></span>
+          <span className="sr-only">MUKESH Digital Portfolio home</span>
         </Link>
 
         <div className="hidden flex-wrap items-center justify-end gap-x-4 gap-y-2 lg:flex">
