@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from 'framer-motion';
-import { ArrowRight, Download, Code2 } from 'lucide-react';
+import { ArrowRight, Download } from 'lucide-react';
 import Button from '../common/Button';
+import HeroPhoto from '../common/HeroPhoto';
 
 export default function HeroSection() {
   const reducedMotion = useReducedMotion();
@@ -47,10 +48,8 @@ export default function HeroSection() {
           </div>
         </div>
 
-        <div aria-hidden="true" className="flex justify-center">
-          <div className="flex aspect-square w-full max-w-sm items-center justify-center rounded-3xl border border-primary/30 bg-card shadow-[0_0_80px_rgba(139,92,246,0.15)]">
-            <Code2 size={120} strokeWidth={1} className="text-primary" />
-          </div>
+        <div className="order-first flex justify-center lg:order-last">
+          <HeroPhoto />
         </div>
 
       </motion.div>
