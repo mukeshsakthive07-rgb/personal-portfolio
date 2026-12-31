@@ -4,6 +4,7 @@ import { Search } from 'lucide-react';
 import projects from '../data/projects.json';
 import ProjectCard from '../components/projects/ProjectCard';
 import SectionHeading from '../components/common/SectionHeading';
+import SEO from '../components/seo/SEO';
 
 export default function Projects() {
   const [search, setSearch] = useState('');
@@ -36,6 +37,11 @@ export default function Projects() {
 
   return (
     <section className="mx-auto max-w-7xl px-6 py-20">
+      <SEO
+        title="Projects"
+        description="Explore Mukesh's engineering, AI, machine learning, computer vision and software development projects."
+        path="/projects"
+      />
       <SectionHeading
         eyebrow="My Work"
         title="Projects"

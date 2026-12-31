@@ -1,11 +1,10 @@
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import * as Icons from 'lucide-react';
 import { ArrowUpRight } from 'lucide-react';
 import { useMotionValue, useMotionTemplate, motion } from 'framer-motion';
+import OptimizedImage from '../common/OptimizedImage';
 
 export default function ProjectCard({ project }) {
-  const [imageFailed, setImageFailed] = useState(false);
   const ProjectIcon = Icons[project.icon] || Icons.FolderCode;
   const mouseX = useMotionValue(0);
   const mouseY = useMotionValue(0);
@@ -39,16 +38,12 @@ export default function ProjectCard({ project }) {
 
       <Link to={`/projects/${project.id}`} className="block">
         <div className="relative flex h-48 items-center justify-center overflow-hidden border-b border-white/10 bg-gradient-to-br from-purple-950/50 to-black">
-          {project.image && !imageFailed ? (
-            <img
-              src={project.image}
-              alt={`${project.title} project preview`}
-              onError={() => setImageFailed(true)}
-              className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
-            />
-          ) : (
-            <ProjectIcon size={64} className="text-purple-400" />
-          )}
+          <OptimizedImage
+            src={project.image}
+            alt={`Screenshot of ${project.title}`}
+            className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            fallback={<ProjectIcon size={64} aria-hidden="true" className="text-purple-400" />}
+          />
 
           {project.featured && (
             <span className="absolute left-4 top-4 rounded-full bg-purple-500/20 px-3 py-1 text-xs text-purple-300">
@@ -95,14 +90,14 @@ export default function ProjectCard({ project }) {
             to={`/projects/${project.id}`}
             className="inline-flex items-center gap-2 text-sm text-purple-400 hover:text-purple-300"
           >
-            View project <ArrowUpRight size={16} />
+            View project <ArrowUpRight size={16} aria-hidden="true" />
           </Link>
 
           {project.github && (
             <a
               href={project.github}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               aria-label={`${project.title} GitHub repository`}
               className="text-zinc-400 hover:text-white"
             >

@@ -3,10 +3,16 @@ import ProfileCard from '../components/common/ProfileCard';
 import InterestCard from '../components/common/InterestCard';
 import SectionHeading from '../components/common/SectionHeading';
 import GlassCard from '../components/common/GlassCard';
+import SEO from '../components/seo/SEO';
 
 export default function About() {
   return (
     <section className="mx-auto max-w-7xl px-6 py-20">
+      <SEO
+        title="About Me"
+        description="Learn about Mukesh, his engineering education, interests, technical journey and career goals."
+        path="/about"
+      />
 
       <SectionHeading
         eyebrow="Introduction"

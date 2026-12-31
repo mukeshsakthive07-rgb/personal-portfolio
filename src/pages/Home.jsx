@@ -7,6 +7,8 @@ import skills from '../data/skills.json';
 import certificates from '../data/certifications.json';
 import AnimatedCounter from '../components/common/AnimatedCounter';
 import ScrollReveal from '../components/effects/ScrollReveal';
+import SEO from '../components/seo/SEO';
+import StructuredData from '../components/seo/StructuredData';
 
 const interests = [
   {
@@ -29,6 +31,8 @@ const interests = [
 export default function Home() {
   return (
     <>
+      <SEO path="/" />
+      <StructuredData />
       <HeroSection />
 
       <ScrollReveal className="mx-auto max-w-7xl px-6 py-12">

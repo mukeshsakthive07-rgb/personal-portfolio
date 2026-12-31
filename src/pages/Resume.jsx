@@ -14,6 +14,7 @@ import contact from "../data/contact.json";
 import skills from "../data/skills.json";
 import projects from "../data/projects.json";
 import experiences from "../data/experience.json";
+import SEO from "../components/seo/SEO";
 
 function ResumeSection({ icon: Icon, title, children }) {
   return (
@@ -48,6 +49,11 @@ export default function Resume() {
 
   return (
     <section className="mx-auto max-w-6xl px-6 py-20">
+      <SEO
+        title="Resume"
+        description="View Mukesh's education, technical skills, selected projects and experience."
+        path="/resume"
+      />
       <div className="overflow-hidden rounded-3xl border border-purple-500/20 bg-gradient-to-br from-purple-950/30 to-[#09090B] p-8 md:p-12">
         <p className="text-sm font-medium uppercase tracking-[0.2em] text-purple-400">
           Professional Resume

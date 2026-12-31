@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import * as Icons from 'lucide-react';
 import { ArrowLeft, ExternalLink, CheckCircle2 } from 'lucide-react';
 import projects from '../data/projects.json';
+import SEO from '../components/seo/SEO';
 
 export default function ProjectDetail() {
   const { id } = useParams();
@@ -12,6 +13,7 @@ export default function ProjectDetail() {
   if (!project) {
     return (
       <section className="mx-auto max-w-5xl px-6 py-20">
+        <SEO title="Project Not Found" noindex={true} path={`/projects/${id}`} />
         <h1 className="text-3xl font-bold text-white">Project not found</h1>
         <Link to="/projects" className="mt-5 inline-block text-purple-400">
           Back to projects
@@ -24,6 +26,11 @@ export default function ProjectDetail() {
 
   return (
     <section className="mx-auto max-w-5xl px-6 py-16">
+      <SEO
+        title={project.title}
+        description={project.description}
+        path={`/projects/${project.id}`}
+      />
       <Link to="/projects" className="inline-flex items-center gap-2 text-zinc-400 hover:text-purple-400">
         <ArrowLeft size={18} /> Back to projects
       </Link>

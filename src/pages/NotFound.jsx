@@ -5,10 +5,12 @@ import {
   ArrowLeft,
   Search
 } from "lucide-react";
+import SEO from "../components/seo/SEO";
 
 export default function NotFound() {
   return (
     <section className="flex min-h-[75vh] flex-col items-center justify-center px-6 text-center">
+      <SEO title="Page Not Found" noindex={true} path="/404" />
       <motion.p
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}

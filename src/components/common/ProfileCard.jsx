@@ -1,21 +1,19 @@
 import { UserRound, MapPin, Mail } from 'lucide-react';
 import GlassCard from './GlassCard';
+import OptimizedImage from './OptimizedImage';
 
 export default function ProfileCard({ profile }) {
   return (
     <GlassCard className="flex flex-col items-center text-center">
 
       <div className="flex h-48 w-48 items-center justify-center overflow-hidden rounded-3xl border border-primary/30 bg-surface">
-        {profile.profile_image ? (
-          <img
-            src={profile.profile_image}
-            alt={`${profile.full_name} professional portrait`}
-            className="h-full w-full object-cover"
-            onError={(event) => { event.currentTarget.style.display = 'none'; }}
-          />
-        ) : (
-          <UserRound size={80} strokeWidth={1} className="text-primary" />
-        )}
+        <OptimizedImage
+          src={profile.profile_image}
+          alt={`${profile.full_name} professional portrait`}
+          className="h-full w-full object-cover"
+          priority={true}
+          fallback={<UserRound size={80} strokeWidth={1} aria-hidden="true" className="text-primary" />}
+        />
       </div>
 
       <h2 className="mt-6 font-heading text-3xl font-bold">
@@ -30,7 +28,7 @@ export default function ProfileCard({ profile }) {
 
         {profile.location && (
           <div className="flex items-center justify-center gap-2">
-            <MapPin size={16} />
+            <MapPin size={16} aria-hidden="true" />
             {profile.location}
           </div>
         )}
@@ -40,7 +38,7 @@ export default function ProfileCard({ profile }) {
             href={`mailto:${profile.professional_email}`}
             className="flex items-center justify-center gap-2 hover:text-primary"
           >
-            <Mail size={16} />
+            <Mail size={16} aria-hidden="true" />
             {profile.professional_email}
           </a>
         )}

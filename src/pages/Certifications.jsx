@@ -4,6 +4,7 @@ import certificates from "../data/certifications.json";
 import SectionHeading from "../components/common/SectionHeading";
 import CertificateCard from "../components/certifications/CertificateCard";
 import CertificatePreview from "../components/certifications/CertificatePreview";
+import SEO from "../components/seo/SEO";
 
 export default function Certifications() {
   const [category, setCategory] = useState("All");
@@ -27,6 +28,11 @@ export default function Certifications() {
 
   return (
     <section className="mx-auto max-w-7xl px-6 py-20">
+      <SEO
+        title="Certifications"
+        description="View Mukesh's verified certifications, courses and technical workshops."
+        path="/certifications"
+      />
       <SectionHeading
         eyebrow="Continuous Learning"
         title="Certifications"

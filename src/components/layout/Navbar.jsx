@@ -17,13 +17,17 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-xl">
       <nav aria-label="Main navigation" className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
 
-        <Link to="/" className="font-heading text-2xl font-bold">
+        <Link to="/" aria-label="MUKESH Digital Portfolio home" className="font-heading text-2xl font-bold">
           M<span className="text-primary">.</span>
         </Link>
 
         <div className="hidden flex-wrap items-center justify-end gap-x-4 gap-y-2 lg:flex">
           {navigation.map((item) => (
-            <NavLink key={item.path} to={item.path} className={linkStyle}>
+            <NavLink
+              key={item.path}
+              to={item.path}
+              className={linkStyle}
+            >
               {item.label}
             </NavLink>
           ))}
@@ -32,17 +36,21 @@ export default function Navbar() {
         <button
           type="button"
           className="rounded-button p-2 lg:hidden"
-          aria-label={isOpen ? 'Close navigation' : 'Open navigation'}
+          aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'}
           aria-expanded={isOpen}
           aria-controls="mobile-navigation"
           onClick={() => setIsOpen(!isOpen)}
         >
-          {isOpen ? <X /> : <Menu />}
+          {isOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
       </nav>
 
       {isOpen && (
-        <div id="mobile-navigation" className="border-t border-border px-6 py-4 lg:hidden">
+        <nav
+          id="mobile-navigation"
+          aria-label="Mobile navigation"
+          className="border-t border-border px-6 py-4 lg:hidden"
+        >
           <div className="flex flex-col gap-5">
             {navigation.map((item) => (
               <NavLink
@@ -55,7 +63,7 @@ export default function Navbar() {
               </NavLink>
             ))}
           </div>
-        </div>
+        </nav>
       )}
     </header>
   );

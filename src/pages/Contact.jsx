@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 
 import contact from "../data/contact.json";
+import SEO from "../components/seo/SEO";
 
 function GithubIcon({ size = 23 }) {
   return (
@@ -174,6 +175,11 @@ export default function Contact() {
 
   return (
     <section className="mx-auto max-w-7xl px-6 py-20">
+      <SEO
+        title="Contact"
+        description="Get in touch with Mukesh for internships, collaborations and engineering projects."
+        path="/contact"
+      />
       <div className="max-w-3xl">
         <p className="text-sm font-medium uppercase tracking-[0.2em] text-purple-400">
           Let's Connect

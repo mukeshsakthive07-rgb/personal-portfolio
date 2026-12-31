@@ -2,10 +2,16 @@ import { Trophy } from "lucide-react";
 import achievements from "../data/achievements.json";
 import SectionHeading from "../components/common/SectionHeading";
 import AchievementCard from "../components/achievements/AchievementCard";
+import SEO from "../components/seo/SEO";
 
 export default function Achievements() {
   return (
     <section className="mx-auto max-w-7xl px-6 py-20">
+      <SEO
+        title="Achievements"
+        description="Explore Mukesh's competitions, milestones and engineering achievements."
+        path="/achievements"
+      />
       <SectionHeading
         eyebrow="Milestones"
         title="Achievements"
