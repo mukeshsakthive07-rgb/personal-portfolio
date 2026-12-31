@@ -113,3 +113,65 @@ h4 {
     transition-duration: 0.01ms !important;
   }
 }
+
+.global-gradient {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background: #09090b;
+  isolation: isolate;
+}
+
+.gradient-orb {
+  position: absolute;
+  left: var(--left);
+  top: var(--top);
+  width: var(--size);
+  height: var(--size);
+  opacity: var(--opacity);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    var(--color) 0%,
+    transparent 70%
+  );
+  animation: gradient-flow var(--duration) ease-in-out infinite alternate;
+}
+
+.gradient-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(9, 9, 11, 0.35);
+}
+
+@keyframes gradient-flow {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(
+      calc(var(--move-x) * 0.5),
+      calc(var(--move-y) * 0.5),
+      0
+    ) scale(1.15);
+  }
+  100% {
+    transform: translate3d(
+      var(--move-x),
+      var(--move-y),
+      0
+    ) scale(0.95);
+  }
+}
+
+.global-gradient.is-paused .gradient-orb {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gradient-orb {
+    animation: none;
+  }
+}

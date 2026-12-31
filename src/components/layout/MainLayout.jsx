@@ -10,9 +10,8 @@ import Navbar from "./Navbar";
 import Footer from "./Footer";
 
 import SkipLink from "../accessibility/SkipLink";
-import CursorGlow from "../effects/CursorGlow";
+import AnimatedGradientBackground from "../common/AnimatedGradientBackground";
 import ScrollProgress from "../effects/ScrollProgress";
-import BackgroundEffects from "../effects/BackgroundEffects";
 import BackToTop from "../effects/BackToTop";
 import LoadingScreen from "../common/LoadingScreen";
 
@@ -51,10 +50,9 @@ export default function MainLayout() {
   }, [location.pathname]);
 
   return (
-    <div className="relative flex min-h-screen flex-col overflow-x-clip bg-[#09090B] text-white">
+    <div className="relative flex min-h-screen flex-col overflow-x-clip text-white">
       <SkipLink />
-      <BackgroundEffects />
-      <CursorGlow />
+      <AnimatedGradientBackground />
       <ScrollProgress />
 
       <div className="relative z-10 flex min-h-screen flex-col">
