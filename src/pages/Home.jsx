@@ -2,6 +2,11 @@ import { Brain, Cpu, Code2 } from 'lucide-react';
 import HeroSection from '../components/home/HeroSection';
 import SectionHeading from '../components/common/SectionHeading';
 import GlassCard from '../components/common/GlassCard';
+import projects from '../data/projects.json';
+import skills from '../data/skills.json';
+import certificates from '../data/certifications.json';
+import AnimatedCounter from '../components/common/AnimatedCounter';
+import ScrollReveal from '../components/effects/ScrollReveal';
 
 const interests = [
   {
@@ -25,6 +30,38 @@ export default function Home() {
   return (
     <>
       <HeroSection />
+
+      <ScrollReveal className="mx-auto max-w-7xl px-6 py-12">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+          {[
+            {
+              label: 'Projects',
+              value: projects.length,
+            },
+            {
+              label: 'Skill Categories',
+              value: skills.length,
+            },
+            {
+              label: 'Certifications',
+              value: certificates.length,
+            },
+          ].map((item) => (
+            <article
+              key={item.label}
+              className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 text-center"
+            >
+              <p className="text-4xl font-bold text-purple-400">
+                <AnimatedCounter value={item.value} />
+              </p>
+
+              <p className="mt-2 text-sm text-zinc-400">
+                {item.label}
+              </p>
+            </article>
+          ))}
+        </div>
+      </ScrollReveal>
 
       <section className="mx-auto max-w-7xl px-6 py-24">
         <SectionHeading

@@ -2,13 +2,41 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import * as Icons from 'lucide-react';
 import { ArrowUpRight } from 'lucide-react';
+import { useMotionValue, useMotionTemplate, motion } from 'framer-motion';
 
 export default function ProjectCard({ project }) {
   const [imageFailed, setImageFailed] = useState(false);
   const ProjectIcon = Icons[project.icon] || Icons.FolderCode;
+  const mouseX = useMotionValue(0);
+  const mouseY = useMotionValue(0);
+
+  function handlePointerMove(event) {
+    const bounds = event.currentTarget.getBoundingClientRect();
+    mouseX.set(event.clientX - bounds.left);
+    mouseY.set(event.clientY - bounds.top);
+  }
+
+  const spotlightBackground = useMotionTemplate`
+    radial-gradient(
+      350px circle at ${mouseX}px ${mouseY}px,
+      rgba(139, 92, 246, 0.16),
+      transparent 80%
+    )
+  `;
 
   return (
-    <article className="group overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] transition duration-300 hover:-translate-y-1 hover:border-purple-500/40">
+    <article
+      onPointerMove={handlePointerMove}
+      className="group relative isolate overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] transition duration-300 hover:-translate-y-1 hover:border-purple-500/40"
+    >
+      <motion.div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-10 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+        style={{
+          background: spotlightBackground,
+        }}
+      />
+
       <Link to={`/projects/${project.id}`} className="block">
         <div className="relative flex h-48 items-center justify-center overflow-hidden border-b border-white/10 bg-gradient-to-br from-purple-950/50 to-black">
           {project.image && !imageFailed ? (

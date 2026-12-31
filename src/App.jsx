@@ -13,7 +13,7 @@ import Certifications from "./pages/Certifications";
 import Achievements from "./pages/Achievements";
 import Resume from "./pages/Resume";
 import Contact from "./pages/Contact";
-import PlaceholderPage from "./pages/PlaceholderPage";
+import NotFound from "./pages/NotFound";
 
 export default function App() {
   return (
@@ -36,8 +36,7 @@ export default function App() {
           <Route path="resume" element={<Resume />} />
           <Route path="contact" element={<Contact />} />
 
-          <Route path=":page" element={<PlaceholderPage />} />
-          <Route path="*" element={<PlaceholderPage />} />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </BrowserRouter>
