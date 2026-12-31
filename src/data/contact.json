@@ -1,0 +1,35 @@
+{
+  "name": "MUKESH",
+  "role": "ECE Student | AI & Software Developer",
+  "headline": "Building intelligent software and exploring the future of electronics and artificial intelligence.",
+  "email": "",
+  "phone": "",
+  "location": "Puducherry, India",
+  "github": "https://github.com/mukeshsakthive07-rgb",
+  "linkedin": "",
+  "instagram": "",
+  "portfolio": "",
+  "availability": "Open to learning opportunities, internships and project collaborations",
+  "resume": {
+    "available": false,
+    "file": "/resume.pdf",
+    "fileName": "Mukesh_Resume.pdf"
+  },
+  "education": [
+    {
+      "institution": "Sri Manakula Vinayagar Engineering College",
+      "degree": "Bachelor of Engineering",
+      "field": "Electronics and Communication Engineering",
+      "period": "",
+      "grade": ""
+    }
+  ],
+  "interests": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Computer Vision",
+    "Software Development",
+    "Electronics",
+    "Automation"
+  ]
+}
