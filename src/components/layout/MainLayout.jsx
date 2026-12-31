@@ -10,7 +10,7 @@ import Navbar from "./Navbar";
 import Footer from "./Footer";
 
 import SkipLink from "../accessibility/SkipLink";
-import AnimatedGradientBackground from "../common/AnimatedGradientBackground";
+import VantaBackground from "../effects/VantaBackground";
 import ScrollProgress from "../effects/ScrollProgress";
 import BackToTop from "../effects/BackToTop";
 import LoadingScreen from "../common/LoadingScreen";
@@ -52,10 +52,10 @@ export default function MainLayout() {
   return (
     <div className="relative flex min-h-screen flex-col overflow-x-clip text-white">
       <SkipLink />
-      <AnimatedGradientBackground />
+      <VantaBackground />
       <ScrollProgress />
 
-      <div className="relative z-10 flex min-h-screen flex-col">
+      <div className="portfolio-content relative z-10 flex min-h-screen flex-col">
         <Navbar />
 
         <main id="main-content" tabIndex={-1} className="flex-1 outline-none">
