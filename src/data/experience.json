@@ -1,0 +1,52 @@
+[
+  {
+    "id": "independent-developer",
+    "role": "Independent Software and AI Project Development",
+    "organization": "Personal Projects",
+    "type": "Project Experience",
+    "startDate": "",
+    "endDate": "",
+    "current": true,
+    "location": "Puducherry, India",
+    "description": "Exploring artificial intelligence, machine learning, macOS application development, computer vision and intelligent automation through independent projects.",
+    "responsibilities": [
+      "Design and develop personal software projects.",
+      "Explore machine learning and computer vision applications.",
+      "Develop intelligent macOS interface concepts.",
+      "Research AI agents and automation workflows.",
+      "Use Git and GitHub for version control."
+    ],
+    "technologies": [
+      "Python",
+      "Swift",
+      "SwiftUI",
+      "React",
+      "OpenCV",
+      "MediaPipe",
+      "TensorFlow"
+    ]
+  },
+  {
+    "id": "ece-academic-learning",
+    "role": "Electronics and Communication Engineering",
+    "organization": "Sri Manakula Vinayagar Engineering College",
+    "type": "Academic Experience",
+    "startDate": "",
+    "endDate": "",
+    "current": true,
+    "location": "Puducherry, India",
+    "description": "Building knowledge in electronics, communication systems, programming and engineering fundamentals.",
+    "responsibilities": [
+      "Study electronics and communication engineering concepts.",
+      "Complete academic practical work and assignments.",
+      "Explore the relationship between hardware and software.",
+      "Develop problem-solving and technical communication skills."
+    ],
+    "technologies": [
+      "Electronics",
+      "Programming",
+      "Circuit Design",
+      "Engineering Mathematics"
+    ]
+  }
+]
