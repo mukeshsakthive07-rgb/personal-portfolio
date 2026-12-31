@@ -1,0 +1,38 @@
+[
+  {
+    "id": "engineering",
+    "institution_name": "Sri Manakula Vinayagar Engineering College",
+    "degree": "Bachelor of Engineering",
+    "department": "Electronics and Communication Engineering",
+    "location": "",
+    "start_year": "",
+    "end_year": "",
+    "grade": "",
+    "description": "Engineering education focused on electronics, communication systems and technical problem-solving.",
+    "coursework": []
+  },
+  {
+    "id": "higher-secondary",
+    "institution_name": "",
+    "degree": "Higher Secondary Education",
+    "department": "",
+    "location": "",
+    "start_year": "",
+    "end_year": "",
+    "grade": "",
+    "description": "",
+    "coursework": []
+  },
+  {
+    "id": "secondary",
+    "institution_name": "",
+    "degree": "Secondary Education",
+    "department": "",
+    "location": "",
+    "start_year": "",
+    "end_year": "",
+    "grade": "",
+    "description": "",
+    "coursework": []
+  }
+]

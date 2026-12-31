@@ -1,0 +1,60 @@
+{
+  "full_name": "MUKESH",
+  "professional_title": "Electronics and Communication Engineering Student",
+  "tagline": "Learn. Build. Innovate.",
+  "profile_image": "",
+  "biography": [
+    "I am an Electronics and Communication Engineering student interested in artificial intelligence, machine learning, electronics and software development.",
+    "I enjoy learning new technologies and applying engineering concepts through practical projects, experimentation and problem-solving."
+  ],
+  "career_objective": "To develop strong engineering and software development skills, gain practical experience and contribute to innovative technology projects.",
+  "professional_email": "",
+  "location": "",
+  "languages": [],
+  "interests": [
+    {
+      "id": "ai",
+      "name": "Artificial Intelligence",
+      "icon": "Brain"
+    },
+    {
+      "id": "ml",
+      "name": "Machine Learning",
+      "icon": "Bot"
+    },
+    {
+      "id": "vision",
+      "name": "Computer Vision",
+      "icon": "ScanFace"
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "icon": "Cpu"
+    },
+    {
+      "id": "software",
+      "name": "Software Development",
+      "icon": "Code2"
+    },
+    {
+      "id": "automation",
+      "name": "Automation",
+      "icon": "Workflow"
+    }
+  ],
+  "values": [
+    {
+      "title": "Continuous Learning",
+      "description": "Improving knowledge and technical abilities through consistent learning."
+    },
+    {
+      "title": "Innovation",
+      "description": "Exploring creative solutions to engineering problems."
+    },
+    {
+      "title": "Practical Development",
+      "description": "Applying theoretical concepts through real projects."
+    }
+  ]
+}

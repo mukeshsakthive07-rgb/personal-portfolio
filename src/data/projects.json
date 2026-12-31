@@ -1,0 +1,155 @@
+[
+  {
+    "id": "nexus-ai",
+    "title": "NEXUS AI",
+    "subtitle": "Personal AI Agent",
+    "category": "Artificial Intelligence",
+    "status": "In Development",
+    "featured": true,
+    "icon": "BrainCircuit",
+    "image": "",
+    "description": "A personal AI agent designed to assist with research, planning, coding and everyday digital workflows.",
+    "overview": "NEXUS AI explores how multiple specialized agents can work together to create a powerful personal assistant.",
+    "problem": "Managing research, tasks and digital information across different applications can be time-consuming.",
+    "solution": "Create a centralized AI assistant with specialized agents for different responsibilities.",
+    "features": [
+      "Multi-agent architecture",
+      "Research assistant",
+      "Planning and task management",
+      "Coding assistant",
+      "Persistent memory",
+      "Personal automation"
+    ],
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "React",
+      "SQLite",
+      "Gemini"
+    ],
+    "github": "",
+    "demo": "",
+    "challenges": "Coordinating multiple agents while maintaining useful context and efficient responses.",
+    "future": "Expand integrations, automation and personal productivity capabilities."
+  },
+  {
+    "id": "niru-island",
+    "title": "NIRU Dynamic Island",
+    "subtitle": "Smart macOS Menu Bar",
+    "category": "macOS Development",
+    "status": "In Development",
+    "featured": true,
+    "icon": "Laptop",
+    "image": "",
+    "description": "A compact macOS Dynamic Island concept that brings useful controls and information together.",
+    "overview": "A native macOS interface that transforms a small screen area into an interactive productivity space.",
+    "problem": "Frequently used information and controls are scattered across different applications.",
+    "solution": "Create a single expandable interface for frequently used features.",
+    "features": [
+      "Expandable island interface",
+      "Smart shortcuts",
+      "Music integration",
+      "Animated transitions",
+      "Compact menu bar experience"
+    ],
+    "technologies": [
+      "Swift",
+      "SwiftUI",
+      "AppKit"
+    ],
+    "github": "https://github.com/mukeshsakthive07-rgb/NIRU-Dynamic-Island",
+    "demo": "",
+    "challenges": "Managing window positioning, animations and compact layouts.",
+    "future": "Improve system integrations and adaptive interface behavior."
+  },
+  {
+    "id": "ai-smart-sidebar",
+    "title": "AI Smart Sidebar",
+    "subtitle": "Intelligent Application Launcher",
+    "category": "macOS Development",
+    "status": "In Development",
+    "featured": true,
+    "icon": "PanelRight",
+    "image": "",
+    "description": "A floating macOS sidebar designed for fast application access and intelligent organization.",
+    "overview": "A bezel-attached sidebar that provides quick access to applications, favorites and search.",
+    "problem": "Switching between frequently used applications can interrupt productivity.",
+    "solution": "Provide a compact, searchable and customizable application launcher.",
+    "features": [
+      "Edge-triggered sidebar",
+      "Favorite applications",
+      "Application search",
+      "Category filtering",
+      "Customizable layout"
+    ],
+    "technologies": [
+      "Swift",
+      "SwiftUI",
+      "AppKit"
+    ],
+    "github": "",
+    "demo": "",
+    "challenges": "Creating smooth transitions while keeping the sidebar unobtrusive.",
+    "future": "Introduce intelligent application suggestions."
+  },
+  {
+    "id": "hand-controlled-circuit-simulator",
+    "title": "Hand-Controlled Circuit Simulator",
+    "subtitle": "Computer Vision and Electronics",
+    "category": "Computer Vision",
+    "status": "Prototype",
+    "featured": true,
+    "icon": "Hand",
+    "image": "",
+    "description": "An experimental interface for interacting with electronic components using hand gestures.",
+    "overview": "A computer vision project exploring gesture-based interaction with electronic circuit components.",
+    "problem": "Traditional circuit interfaces rely mainly on mouse and keyboard input.",
+    "solution": "Use hand tracking to move components and draw circuit connections.",
+    "features": [
+      "Real-time hand tracking",
+      "Gesture recognition",
+      "Drag electronic components",
+      "Draw circuit connections",
+      "Interactive workspace"
+    ],
+    "technologies": [
+      "Python",
+      "OpenCV",
+      "MediaPipe"
+    ],
+    "github": "",
+    "demo": "",
+    "challenges": "Accurately distinguishing pinch gestures from normal finger movement.",
+    "future": "Improve gesture accuracy and integrate functional circuit simulation."
+  },
+  {
+    "id": "niru-connect",
+    "title": "NIRU Connect",
+    "subtitle": "Android and Mac Connectivity",
+    "category": "Networking",
+    "status": "In Development",
+    "featured": false,
+    "icon": "Smartphone",
+    "image": "",
+    "description": "A concept for secure wireless connectivity between Android and macOS devices.",
+    "overview": "A device connectivity project exploring secure communication over local Wi-Fi.",
+    "problem": "Cross-platform device integration can require multiple tools and complicated setup.",
+    "solution": "Explore a unified pairing and communication experience.",
+    "features": [
+      "QR-based pairing",
+      "Local Wi-Fi communication",
+      "Secure connection design",
+      "Automatic reconnection concept"
+    ],
+    "technologies": [
+      "Android",
+      "macOS",
+      "TLS",
+      "Networking"
+    ],
+    "github": "",
+    "demo": "",
+    "challenges": "Designing reliable and secure cross-platform communication.",
+    "future": "Expand device synchronization capabilities."
+  }
+]

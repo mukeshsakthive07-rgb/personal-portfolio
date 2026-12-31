@@ -1,0 +1,132 @@
+[
+  {
+    "id": "programming",
+    "title": "Programming Languages",
+    "icon": "Code2",
+    "skills": [
+      {
+        "name": "Python",
+        "icon": "FileCode2",
+        "level": "Learning"
+      },
+      {
+        "name": "JavaScript",
+        "icon": "Braces",
+        "level": "Learning"
+      },
+      {
+        "name": "C",
+        "icon": "Code2",
+        "level": "Academic"
+      }
+    ]
+  },
+  {
+    "id": "web",
+    "title": "Web Development",
+    "icon": "Globe",
+    "skills": [
+      {
+        "name": "HTML",
+        "icon": "FileCode2",
+        "level": "Learning"
+      },
+      {
+        "name": "CSS",
+        "icon": "Palette",
+        "level": "Learning"
+      },
+      {
+        "name": "React",
+        "icon": "Atom",
+        "level": "Learning"
+      },
+      {
+        "name": "Tailwind CSS",
+        "icon": "Wind",
+        "level": "Learning"
+      }
+    ]
+  },
+  {
+    "id": "ai-ml",
+    "title": "Artificial Intelligence & Machine Learning",
+    "icon": "BrainCircuit",
+    "skills": [
+      {
+        "name": "Machine Learning",
+        "icon": "Brain",
+        "level": "Learning"
+      },
+      {
+        "name": "TensorFlow",
+        "icon": "Network",
+        "level": "Learning"
+      },
+      {
+        "name": "Computer Vision",
+        "icon": "ScanEye",
+        "level": "Learning"
+      },
+      {
+        "name": "MediaPipe",
+        "icon": "Hand",
+        "level": "Project Practice"
+      },
+      {
+        "name": "OpenCV",
+        "icon": "Camera",
+        "level": "Project Practice"
+      }
+    ]
+  },
+  {
+    "id": "electronics",
+    "title": "Electronics & Hardware",
+    "icon": "Cpu",
+    "skills": [
+      {
+        "name": "Digital Electronics",
+        "icon": "CircuitBoard",
+        "level": "Academic"
+      },
+      {
+        "name": "Circuit Design",
+        "icon": "Cable",
+        "level": "Learning"
+      },
+      {
+        "name": "Embedded Systems",
+        "icon": "Microchip",
+        "level": "Learning"
+      }
+    ]
+  },
+  {
+    "id": "tools",
+    "title": "Developer Tools",
+    "icon": "Terminal",
+    "skills": [
+      {
+        "name": "Git",
+        "icon": "GitBranch",
+        "level": "Learning"
+      },
+      {
+        "name": "GitHub",
+        "icon": "Github",
+        "level": "Learning"
+      },
+      {
+        "name": "VS Code",
+        "icon": "Monitor",
+        "level": "Learning"
+      },
+      {
+        "name": "macOS Development",
+        "icon": "Laptop",
+        "level": "Project Practice"
+      }
+    ]
+  }
+]
