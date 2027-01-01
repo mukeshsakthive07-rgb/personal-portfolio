@@ -10,7 +10,7 @@ import Navbar from "./Navbar";
 import Footer from "./Footer";
 
 import SkipLink from "../accessibility/SkipLink";
-import VantaBackground from "../effects/VantaBackground";
+import EarthJourneyBackground from "../effects/EarthJourneyBackground";
 import ScrollProgress from "../effects/ScrollProgress";
 import BackToTop from "../effects/BackToTop";
 import LoadingScreen from "../common/LoadingScreen";
@@ -52,7 +52,7 @@ export default function MainLayout() {
   return (
     <div className="relative flex min-h-screen flex-col overflow-x-clip text-white">
       <SkipLink />
-      <VantaBackground />
+      <EarthJourneyBackground />
       <ScrollProgress />
 
       <div className="portfolio-content relative z-10 flex min-h-screen flex-col">
