@@ -467,6 +467,8 @@ export default function EarthJourneyBackground() {
   const location = useLocation();
   const isHome = location.pathname === "/";
   const currentLayer = layers[activeLayerIndex] || layers[0];
+  const nextLayer = layers[(activeLayerIndex + 1) % layers.length];
+  const hideBottomPill = activeLayerIndex === layers.length - 1;
 
   function jumpToSection(sectionId) {
     const target = document.getElementById(sectionId);
@@ -480,7 +482,7 @@ export default function EarthJourneyBackground() {
       <canvas
         ref={canvasRef}
         aria-hidden="true"
-        className="pointer-events-none fixed inset-0 z-0 h-screen w-full"
+        className="pointer-events-none fixed inset-0 z-0 h-dvh w-full"
       />
 
       {isHome && (
@@ -525,22 +527,35 @@ export default function EarthJourneyBackground() {
         </nav>
       )}
 
-      <div
-        aria-hidden="true"
-        className={`pointer-events-none fixed bottom-6 left-6 z-20 hidden items-center gap-3 rounded-full border border-white/10 bg-[#09090B]/70 px-4 py-2 text-xs text-zinc-300 backdrop-blur-md lg:flex ${
-          isHome ? "xl:hidden" : ""
-        }`}
-      >
-        <span className="h-2 w-2 rounded-full bg-purple-400" />
-        <span className="font-mono font-semibold text-purple-300">
-          {currentLayer.altitude}
-        </span>
-        <span className="text-zinc-500">·</span>
-        <span>{currentLayer.label}</span>
-        <span className="hidden text-zinc-500 xl:inline">
-          ({currentLayer.environmentName})
-        </span>
-      </div>
+      {!hideBottomPill && (
+        isHome ? (
+          <button
+            type="button"
+            onClick={() => jumpToSection(nextLayer.sectionId)}
+            aria-label={`Current altitude ${currentLayer.altitude} ${currentLayer.label}. Tap to jump to ${nextLayer.label}`}
+            className="fixed bottom-4 left-4 z-20 flex items-center gap-2 rounded-full border border-white/15 bg-[#09090B]/80 px-3.5 py-2 text-xs text-zinc-200 backdrop-blur-md transition hover:border-purple-400/50 sm:bottom-6 sm:left-6 xl:hidden"
+          >
+            <span className="h-2 w-2 rounded-full bg-purple-400" aria-hidden="true" />
+            <span className="font-mono font-semibold text-purple-300">
+              {currentLayer.altitude}
+            </span>
+            <span className="text-zinc-500" aria-hidden="true">·</span>
+            <span>{currentLayer.label}</span>
+          </button>
+        ) : (
+          <div
+            aria-hidden="true"
+            className="pointer-events-none fixed bottom-4 left-4 z-20 flex items-center gap-2 rounded-full border border-white/10 bg-[#09090B]/75 px-3.5 py-2 text-xs text-zinc-300 backdrop-blur-md sm:bottom-6 sm:left-6"
+          >
+            <span className="h-2 w-2 rounded-full bg-purple-400" />
+            <span className="font-mono font-semibold text-purple-300">
+              {currentLayer.altitude}
+            </span>
+            <span className="text-zinc-500">·</span>
+            <span>{currentLayer.label}</span>
+          </div>
+        )
+      )}
     </>
   );
 }

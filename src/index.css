@@ -33,6 +33,7 @@ html {
 body {
   margin: 0;
   min-width: 320px;
+  overflow-x: clip;
   background: #09090b;
   color: #ffffff;
   font-family: var(--font-sans);
@@ -178,7 +179,7 @@ h4 {
 
 .hero-photo-container {
   position: relative;
-  width: min(320px, 75vw);
+  width: min(320px, 66vw);
   aspect-ratio: 1;
   display: grid;
   place-items: center;

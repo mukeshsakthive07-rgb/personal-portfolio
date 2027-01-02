@@ -46,7 +46,7 @@ export default function Home() {
       </div>
 
       {/* 80 KM · Stratosphere */}
-      <section id="introduction" className="mx-auto max-w-7xl px-6 py-20">
+      <section id="introduction" className="mx-auto max-w-7xl px-5 py-12 sm:px-6 md:py-20">
         <ScrollReveal>
           <div className="mb-12 grid grid-cols-1 gap-4 sm:grid-cols-3">
             {[
@@ -86,7 +86,7 @@ export default function Home() {
       </section>
 
       {/* 12 KM · Troposphere */}
-      <section id="technology" className="mx-auto max-w-7xl px-6 py-20">
+      <section id="technology" className="mx-auto max-w-7xl px-5 py-12 sm:px-6 md:py-20">
         <ScrollReveal>
           <SectionHeading
             eyebrow="12 KM · Technology"
@@ -112,7 +112,7 @@ export default function Home() {
       </section>
 
       {/* 4.0 KM · Alpine Peaks */}
-      <section id="projects" className="mx-auto max-w-7xl px-6 py-20">
+      <section id="projects" className="mx-auto max-w-7xl px-5 py-12 sm:px-6 md:py-20">
         <ScrollReveal>
           <SectionHeading
             eyebrow="4.0 KM · Alpine Peaks"
@@ -169,7 +169,7 @@ export default function Home() {
       </section>
 
       {/* 1.2 KM · Valleys */}
-      <section id="journey" className="mx-auto max-w-7xl px-6 py-20">
+      <section id="journey" className="mx-auto max-w-7xl px-5 py-12 sm:px-6 md:py-20">
         <ScrollReveal>
           <SectionHeading
             eyebrow="1.2 KM · Valleys"
@@ -198,7 +198,7 @@ export default function Home() {
       </section>
 
       {/* 120 M · Forest */}
-      <section id="vision" className="mx-auto max-w-7xl px-6 py-20">
+      <section id="vision" className="mx-auto max-w-7xl px-5 py-12 sm:px-6 md:py-20">
         <ScrollReveal>
           <div className="rounded-3xl border border-white/10 bg-[#09090B]/72 p-8 backdrop-blur-xl md:p-10">
             <div className="flex items-center gap-3 text-purple-300">

@@ -85,7 +85,6 @@ export default function HeadTrackCanvas({
     }
 
     function onPointerMove(event) {
-      if (event.pointerType === "touch") return;
       pointerMoved = true;
       pointerX = event.clientX;
       pointerY = event.clientY;

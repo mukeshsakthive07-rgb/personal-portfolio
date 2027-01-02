@@ -40,3 +40,26 @@ test("Robots file is available", async ({ request }) => {
   const response = await request.get("/robots.txt");
   expect(response.ok()).toBeTruthy();
 });
+
+test("No horizontal overflow on any page", async ({ page }) => {
+  for (const pageInfo of pages) {
+    await page.goto(pageInfo.path);
+    await page.locator("main").waitFor();
+    const hasOverflow = await page.evaluate(
+      () => document.documentElement.scrollWidth > window.innerWidth
+    );
+    expect(hasOverflow, `Horizontal overflow on ${pageInfo.path}`).toBe(false);
+  }
+});
+
+test("Mobile menu opens and navigates when hamburger button is visible", async ({ page }) => {
+  await page.goto("/");
+  const menuButton = page.getByRole("button", { name: /open navigation menu/i });
+  if (await menuButton.isVisible()) {
+    await menuButton.click();
+    const mobileNav = page.locator("#mobile-navigation");
+    await expect(mobileNav).toBeVisible();
+    await mobileNav.getByRole("link", { name: "Projects" }).click();
+    await expect(page).toHaveURL(/\/projects$/);
+  }
+});
