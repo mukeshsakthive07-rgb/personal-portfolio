@@ -288,6 +288,7 @@ export default function Contact() {
               <input
                 id="contact-name"
                 name="name"
+                autoComplete="name"
                 value={form.name}
                 onChange={updateField}
                 placeholder="Enter your name"
@@ -308,6 +309,7 @@ export default function Contact() {
                 id="contact-email"
                 name="email"
                 type="email"
+                autoComplete="email"
                 value={form.email}
                 onChange={updateField}
                 placeholder="Enter your email"
@@ -323,6 +325,29 @@ export default function Contact() {
               >
                 Subject
               </label>
+
+              <div className="mb-3 flex flex-wrap gap-2">
+                {[
+                  "Internship Opportunity",
+                  "Project Collaboration",
+                  "Technical Discussion"
+                ].map((preset) => (
+                  <button
+                    key={preset}
+                    type="button"
+                    onClick={() =>
+                      setForm((previous) => ({ ...previous, subject: preset }))
+                    }
+                    className={`rounded-full border px-3 py-1 text-xs transition ${
+                      form.subject === preset
+                        ? "border-purple-500 bg-purple-600 text-white"
+                        : "border-white/10 bg-white/5 text-zinc-300 hover:border-purple-400"
+                    }`}
+                  >
+                    {preset}
+                  </button>
+                ))}
+              </div>
 
               <input
                 id="contact-subject"

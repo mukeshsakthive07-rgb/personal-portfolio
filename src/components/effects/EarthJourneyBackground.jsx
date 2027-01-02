@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { useLocation } from "react-router-dom";
 import { earthJourneyConfig } from "../../config/earthJourney";
 
 const { layers, scroll, performance } = earthJourneyConfig;
@@ -463,7 +464,16 @@ export default function EarthJourneyBackground() {
     };
   }, []);
 
+  const location = useLocation();
+  const isHome = location.pathname === "/";
   const currentLayer = layers[activeLayerIndex] || layers[0];
+
+  function jumpToSection(sectionId) {
+    const target = document.getElementById(sectionId);
+    if (target) {
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
 
   return (
     <>
@@ -473,9 +483,53 @@ export default function EarthJourneyBackground() {
         className="pointer-events-none fixed inset-0 z-0 h-screen w-full"
       />
 
+      {isHome && (
+        <nav
+          aria-label="Earth Journey altitude navigation"
+          className="fixed right-5 top-1/2 z-30 hidden -translate-y-1/2 flex-col items-end gap-2 xl:flex"
+        >
+          {layers.map((layer, index) => {
+            const active = index === activeLayerIndex;
+            return (
+              <button
+                key={layer.id}
+                type="button"
+                onClick={() => jumpToSection(layer.sectionId)}
+                aria-current={active ? "true" : undefined}
+                className={`group flex items-center gap-2.5 rounded-full border px-3 py-1.5 text-xs backdrop-blur-md transition ${
+                  active
+                    ? "border-purple-400/60 bg-[#09090B]/85 text-white shadow-[0_0_20px_rgba(139,92,246,0.25)]"
+                    : "border-white/10 bg-[#09090B]/55 text-zinc-400 hover:border-purple-400/40 hover:text-white"
+                }`}
+              >
+                <span className="font-mono text-[11px] text-purple-300">
+                  {layer.altitude}
+                </span>
+                <span className="hidden group-hover:inline">
+                  {layer.label}
+                </span>
+                {active && (
+                  <span className="inline group-hover:hidden">
+                    {layer.label}
+                  </span>
+                )}
+                <span
+                  aria-hidden="true"
+                  className={`h-2 w-2 rounded-full transition ${
+                    active ? "bg-purple-400" : "bg-zinc-600 group-hover:bg-purple-300"
+                  }`}
+                />
+              </button>
+            );
+          })}
+        </nav>
+      )}
+
       <div
         aria-hidden="true"
-        className="pointer-events-none fixed bottom-6 left-6 z-20 hidden items-center gap-3 rounded-full border border-white/10 bg-[#09090B]/70 px-4 py-2 text-xs text-zinc-300 backdrop-blur-md lg:flex"
+        className={`pointer-events-none fixed bottom-6 left-6 z-20 hidden items-center gap-3 rounded-full border border-white/10 bg-[#09090B]/70 px-4 py-2 text-xs text-zinc-300 backdrop-blur-md lg:flex ${
+          isHome ? "xl:hidden" : ""
+        }`}
       >
         <span className="h-2 w-2 rounded-full bg-purple-400" />
         <span className="font-mono font-semibold text-purple-300">

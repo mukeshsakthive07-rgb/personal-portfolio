@@ -6,6 +6,7 @@ import AnimatedCounter from '../components/common/AnimatedCounter';
 import ScrollReveal from '../components/effects/ScrollReveal';
 import SEO from '../components/seo/SEO';
 import StructuredData from '../components/seo/StructuredData';
+import OptimizedImage from '../components/common/OptimizedImage';
 import profile from '../data/profile.json';
 import projects from '../data/projects.json';
 import skills from '../data/skills.json';
@@ -124,24 +125,33 @@ export default function Home() {
               <Link
                 key={project.id}
                 to={`/projects/${project.id}`}
-                className="group rounded-3xl border border-white/10 bg-[#09090B]/72 p-6 backdrop-blur-xl transition hover:-translate-y-1 hover:border-purple-400/50"
+                className="group overflow-hidden rounded-3xl border border-white/10 bg-[#09090B]/72 backdrop-blur-xl transition hover:-translate-y-1 hover:border-purple-400/50"
               >
-                <p className="text-xs font-medium text-purple-300">{project.category}</p>
-                <h3 className="mt-2 text-xl font-semibold text-white group-hover:text-purple-300">
-                  {project.title}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-zinc-300">
-                  {project.description}
-                </p>
-                <div className="mt-4 flex flex-wrap gap-2">
-                  {project.technologies.slice(0, 3).map((tech) => (
-                    <span
-                      key={tech}
-                      className="rounded-lg bg-white/5 px-2.5 py-1 text-xs text-zinc-300"
-                    >
-                      {tech}
-                    </span>
-                  ))}
+                <div className="aspect-video overflow-hidden border-b border-white/10 bg-black/40">
+                  <OptimizedImage
+                    src={project.image}
+                    alt={`Preview of ${project.title}`}
+                    className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                  />
+                </div>
+                <div className="p-6">
+                  <p className="text-xs font-medium text-purple-300">{project.category}</p>
+                  <h3 className="mt-2 text-xl font-semibold text-white group-hover:text-purple-300">
+                    {project.title}
+                  </h3>
+                  <p className="mt-3 text-sm leading-relaxed text-zinc-300">
+                    {project.description}
+                  </p>
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    {project.technologies.slice(0, 3).map((tech) => (
+                      <span
+                        key={tech}
+                        className="rounded-lg bg-white/5 px-2.5 py-1 text-xs text-zinc-300"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               </Link>
             ))}
