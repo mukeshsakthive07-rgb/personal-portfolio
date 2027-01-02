@@ -11,6 +11,7 @@ import {
 
 import contact from "../data/contact.json";
 import SEO from "../components/seo/SEO";
+import HeadTrackCanvas from "../components/common/HeadTrackCanvas";
 
 function GithubIcon({ size = 23 }) {
   return (
@@ -180,19 +181,29 @@ export default function Contact() {
         description="Get in touch with Mukesh for internships, collaborations and engineering projects."
         path="/contact"
       />
-      <div className="max-w-3xl">
-        <p className="text-sm font-medium uppercase tracking-[0.2em] text-purple-400">
-          Let's Connect
-        </p>
+      <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
+        <div className="max-w-3xl">
+          <p className="text-sm font-medium uppercase tracking-[0.2em] text-purple-400">
+            Let's Connect
+          </p>
 
-        <h1 className="mt-4 text-4xl font-bold text-white md:text-6xl">
-          Get in Touch
-        </h1>
+          <h1 className="mt-4 text-4xl font-bold text-white md:text-6xl">
+            Get in Touch
+          </h1>
 
-        <p className="mt-5 text-lg leading-8 text-zinc-400">
-          Have an opportunity, project idea or technology to discuss?
-          I would love to connect and learn.
-        </p>
+          <p className="mt-5 text-lg leading-8 text-zinc-400">
+            Have an opportunity, project idea or technology to discuss?
+            I would love to connect and learn.
+          </p>
+        </div>
+
+        <div className="relative h-36 w-36 shrink-0 overflow-hidden rounded-full border-2 border-purple-400/70 bg-[#140C28] shadow-[0_0_35px_rgba(139,92,246,0.28)] md:h-44 md:w-44">
+          <HeadTrackCanvas
+            alt="Mukesh interactive portrait"
+            zoom={1.18}
+            fallbackSrc="/images/profile.webp"
+          />
+        </div>
       </div>
 
       <div className="mt-12 grid gap-8 lg:grid-cols-2">
